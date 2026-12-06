@@ -1,3 +1,8 @@
 # stellar-fx-quote-cli
 
-Calculate FX conversion quotes, spreads, and fees for remittance corridors.
+Cross-border remittance FX quote and slippage checker for Stellar corridors (e.g., `USDC -> VND`, `XLM -> PHP`).
+
+## Run tests
+```bash
+python -m unittest discover -s tests
+```
